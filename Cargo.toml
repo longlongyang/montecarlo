@@ -1,0 +1,12 @@
+[package]
+name = "monte_carlo_fun"
+version = "0.1.0"
+edition = "2021"
+description = "一个用于学习蒙特卡洛方法的有趣 Rust 项目"
+authors = ["Monte Carlo Learner"]
+
+[dependencies]
+# rand: 生成随机数的核心库
+rand = "0.8"
+# rand_distr: 提供各种概率分布（如正态分布）
+rand_distr = "0.4"
